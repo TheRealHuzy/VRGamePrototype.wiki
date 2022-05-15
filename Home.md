@@ -8,7 +8,5 @@ Most of the combat oriented VR games currently on the market focus on giving pla
 <img height=300px src="https://github.com/TheRealHuzy/VRGamePrototype/blob/main/P02.png">
 </p>
 
-If you want to try the project it is available for downloading on the [Google Drive](https://drive.google.com/drive/folders/1WKzgDM4lX7e2m1FD9TskE16O0l9gia6B?usp=sharing)
-
 * For detailed project documentation check the [AIRbenderVR](https://github.com/TheRealHuzy/VRGamePrototype/blob/main/PrototypeTutorial.pdf) document. Remark: It is written in Croatian.
 * Short gameplay video can be watched [HERE](https://youtu.be/Pm9V8H79mHE) or by clicking on either one of the pictures.

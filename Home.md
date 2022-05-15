@@ -4,9 +4,10 @@ Most of the combat oriented VR games currently on the market focus on giving pla
 
 <p align="center">
 <a href="https://youtu.be/Pm9V8H79mHE">
-<img height=300px src="https://github.com/TheRealHuzy/VRGamePrototype/blob/main/P01.png">
-<img height=300px src="https://github.com/TheRealHuzy/VRGamePrototype/blob/main/P02.png">
+<img height=350px src="https://github.com/TheRealHuzy/VRGamePrototype/blob/main/P01.png">
+<img height=350px src="https://github.com/TheRealHuzy/VRGamePrototype/blob/main/P02.png">
 </p>
 
 * For detailed project documentation check the [AIRbenderVR](https://github.com/TheRealHuzy/VRGamePrototype/blob/main/PrototypeTutorial.pdf) document. Remark: It is written in Croatian.
 * Short gameplay video can be watched [HERE](https://youtu.be/Pm9V8H79mHE) or by clicking on either one of the pictures.
+* Other projects: [AgentSimulation](https://github.com/TheRealHuzy/AgentSimulation/wiki) & [Teaching Unreal Engine](https://github.com/TheRealHuzy/TeachingUnrealEngine/wiki)
